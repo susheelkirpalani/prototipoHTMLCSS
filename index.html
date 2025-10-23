@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cuestionario Visual</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Generador Dinámico de Árbol de Decisiones</h1>
+
+    <div class="card">
+      <!-- Pregunta estática -->
+      <p class="pregunta">
+        <strong
+          >¿Cuál de las siguientes opciones representa mejor un principio ético
+          en e-commerce?</strong
+        >
+      </p>
+
+      <!-- Opciones como botones -->
+      <div class="opciones">
+        <button>Transparencia y protección del consumidor</button>
+        <button>Maximización del beneficio sin límites</button>
+        <button>Promoción agresiva sin verificar información</button>
+      </div>
+
+      <!-- Subpreguntas simuladas -->
+      <div class="input-area">
+        <p>Agrega hasta 3 subpreguntas relacionadas:</p>
+        <input placeholder="Subpregunta 1" />
+        <input placeholder="Subpregunta 2" />
+        <input placeholder="Subpregunta 3" />
+        <button>Guardar Subpreguntas</button>
+      </div>
+
+      <!-- Botón Retroceder -->
+      <button id="retroceder-btn">⬅️ Retroceder</button>
+
+      <!-- Barra de progreso simulada -->
+      <div class="progress-container">
+        <div class="progress-bar" style="width: 40%"></div>
+      </div>
+
+      <!-- Información de ruta -->
+      <div class="path">Ruta: Inicio → Pregunta 1</div>
+      <div class="path" id="rama-info">📍 Estás en Pregunta 1</div>
+    </div>
+
+    <!-- Grafo incrustado (iframe de ejemplo) -->
+    <iframe id="grafo-frame" src="#" title="Grafo"></iframe>
+  </body>
+</html>
